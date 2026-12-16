@@ -5367,6 +5367,63 @@ entries:
           description: "2026-11-24: Bump appVersion to v1.10.0"
         - kind: added
           description: "2026-11-27: Declare container images in the artifacthub.io/images annotation so Artifact Hub can scan them"
+        - kind: changed
+          description: "2026-12-16: Bump appVersion to v1.11.0"
+      artifacthub.io/images: |
+        - name: libretranslate
+          image: libretranslate/libretranslate:v1.11.0
+      artifacthub.io/maintainers: |
+        - name: obeone
+          email: obeone@obeone.org
+      artifacthub.io/signKey: |
+        fingerprint: B9FE852F28888D27F8C9A11CD33E04CD22E335CE
+        url: https://raw.githubusercontent.com/obeone/charts/main/public_key.gpg
+    apiVersion: v2
+    appVersion: v1.11.0
+    created: "2026-12-16T14:01:39.771719394Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.1.0
+    description: Free and Open Source Machine Translation API. Self-hosted, offline
+      capable and easy to setup.
+    digest: d74c6c1e98bbe4fd880699b15539fd740fa72e55d5a86ff0f9c6576824f478a3
+    home: https://github.com/LibreTranslate/LibreTranslate
+    icon: https://raw.githubusercontent.com/obeone/charts/main/logo/libretranslate.svg
+    keywords:
+    - libretranslate
+    - machine translation
+    - self-hosted
+    - open-source
+    - offline capable
+    - translation
+    - translator
+    - api
+    kubeVersion: '>=1.31.0-0'
+    name: libretranslate
+    urls:
+    - https://github.com/obeone/charts/releases/download/libretranslate-2.0.3/libretranslate-2.0.3.tgz
+    version: 2.0.3
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: >-
+            Migrate to bjw-s common 5.1.0 (from 3.7.1); raises the floor to
+            Kubernetes >= 1.31 and Helm >= 3.18. The controller selector label
+            changes from app.kubernetes.io/component to
+            app.kubernetes.io/controller, which is immutable on an existing
+            Deployment: `helm upgrade` from a pre-2.0.0 release will fail unless
+            you delete the Deployment (not the PVC) before upgrading. The models
+            share PVC keeps its `<release>-share` name across the migration,
+            via an explicit persistence suffix; no action needed on your side
+        - kind: changed
+          description: Regenerate README from the unified helm-docs template
+        - kind: added
+          description: Add a disabled Gateway API HTTPRoute example mirroring the Ingress
+        - kind: changed
+          description: "2026-11-24: Bump appVersion to v1.10.0"
+        - kind: added
+          description: "2026-11-27: Declare container images in the artifacthub.io/images annotation so Artifact Hub can scan them"
       artifacthub.io/images: |
         - name: libretranslate
           image: libretranslate/libretranslate:v1.10.0
@@ -9658,6 +9715,65 @@ entries:
           description: "2026-10-27: Bump appVersion to 0.5.7"
         - kind: changed
           description: "2026-11-12: Bump appVersion to 0.5.8"
+        - kind: changed
+          description: "2026-12-16: Bump appVersion to 0.6.1"
+      artifacthub.io/images: |
+        - name: voicestudio
+          image: ghcr.io/debpalash/voicestudio:0.6.1
+      artifacthub.io/license: AGPL-3.0
+      artifacthub.io/links: |
+        - name: Upstream Project
+          url: https://github.com/debpalash/VoiceStudio
+        - name: Docker install guide
+          url: https://github.com/debpalash/VoiceStudio/blob/main/docs/install/docker.md
+      artifacthub.io/maintainers: |
+        - name: obeone
+          email: obeone@obeone.org
+    apiVersion: v2
+    appVersion: 0.6.1
+    created: "2026-12-16T14:01:40.060416432Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 5.2.1
+    description: 'VoiceStudio (formerly OmniVoice Studio) — an open-source, fully
+      local ElevenLabs alternative: voice cloning, voice design, dubbing, dictation,
+      transcription and audiobook creation. This Helm chart runs the headless server
+      image (API + web UI on a single port), CPU by default with optional NVIDIA or
+      AMD ROCm acceleration, driven from values.yaml via the bjw-s common library.'
+    digest: 8a38b7b462c30b08c8ded824a37676b5839a2b872a8654dd443a744e720e7cdf
+    home: https://voicestudio.sh
+    icon: https://raw.githubusercontent.com/obeone/charts/main/logo/voicestudio.png
+    keywords:
+    - tts
+    - text-to-speech
+    - voice-cloning
+    - speech-recognition
+    - dubbing
+    - ai
+    - gpu
+    - self-hosted
+    kubeVersion: '>=1.31.0-0'
+    maintainers:
+    - email: obeone@obeone.org
+      name: obeone
+    name: voicestudio
+    sources:
+    - https://github.com/debpalash/VoiceStudio
+    - https://github.com/debpalash/VoiceStudio/pkgs/container/voicestudio
+    - https://github.com/obeone/charts/tree/main/charts/voicestudio
+    type: application
+    urls:
+    - https://github.com/obeone/charts/releases/download/voicestudio-0.1.3/voicestudio-0.1.3.tgz
+    version: 0.1.3
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: added
+          description: "2026-09-28: Initial release, VoiceStudio 0.5.6 on bjw-s common 5.2.1"
+        - kind: changed
+          description: "2026-10-27: Bump appVersion to 0.5.7"
+        - kind: changed
+          description: "2026-11-12: Bump appVersion to 0.5.8"
       artifacthub.io/images: |
         - name: voicestudio
           image: ghcr.io/debpalash/voicestudio:0.5.8
@@ -10329,4 +10445,4 @@ entries:
     urls:
     - https://github.com/obeone/charts/releases/download/winbox-1.1.0/winbox-1.1.0.tgz
     version: 1.1.0
-generated: "2026-11-28T10:10:43.941170831Z"
+generated: "2026-12-16T14:01:40.060736008Z"
