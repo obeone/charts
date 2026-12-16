@@ -35,7 +35,7 @@ helm install my-release obeone/<chart> --verify
 | 🖌️ | [**draw-things**](charts/draw-things) | `latest` | [Draw Things](https://drawthings.ai) gRPC server — Stable Diffusion inference backend for the macOS/iOS app, GPU-accelerated. |
 | 🔥 | [**firecrawl**](charts/firecrawl) | `2.11.724` | [Firecrawl](https://github.com/firecrawl/firecrawl) — crawl & scrape sites into LLM-ready data (markdown, HTML, JSON). Self-hosted API, workers & Playwright. |
 | 🎨 | [**fooocus**](charts/fooocus) | `latest` | [Fooocus](https://github.com/lllyasviel/Fooocus) — open-source image-generation UI on top of Stable Diffusion. |
-| 🌍 | [**libretranslate**](charts/libretranslate) | `v1.10.0` | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) — free, offline-capable machine-translation API. |
+| 🌍 | [**libretranslate**](charts/libretranslate) | `v1.11.0` | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) — free, offline-capable machine-translation API. |
 | 📡 | [**mktxp**](charts/mktxp) | `latest` | [MKTXP](https://github.com/akpw/mktxp) — Prometheus exporter for MikroTik RouterOS metrics. |
 | 📂 | [**nfs-server**](charts/nfs-server) | `2.2.3` | Lightweight, multi-arch [containerized NFS server](https://github.com/obeone/docker-nfs-server). |
 | 🦙 | [**ollama**](charts/ollama) | `latest` | [Ollama](https://ollama.com) — run LLMs locally, with an optional single-switch transparent Prometheus exporter/proxy sidecar (cosign-signed). GPU-accelerated, multi-arch. |
@@ -44,7 +44,7 @@ helm install my-release obeone/<chart> --verify
 | 📦 | [**parcelapp-mcp**](charts/parcelapp-mcp) | `0.3.2` | [parcelapp-mcp](https://github.com/obeone/parcelapp-mcp) — MCP server over the [Parcel](https://parcelapp.net) delivery-tracking API: list deliveries, add tracking numbers, look up carriers. |
 | 🌐 | [**technitium-dnsserver**](charts/technitium-dnsserver) | `15.6.2` | [Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer) — recursive / authoritative DNS, PiHole & AdGuard alternative. |
 | 📤 | [**transfer.sh**](charts/transfer.sh) | `v1.7.0` | [transfer.sh](https://github.com/dutchcoders/transfer.sh) — CLI-friendly file-sharing with pluggable storage backends. |
-| 🎙️ | [**voicestudio**](charts/voicestudio) | `0.5.8` | [VoiceStudio](https://github.com/debpalash/VoiceStudio) — fully local ElevenLabs alternative: voice cloning, voice design, dubbing, transcription. CPU, NVIDIA or AMD ROCm. |
+| 🎙️ | [**voicestudio**](charts/voicestudio) | `0.6.1` | [VoiceStudio](https://github.com/debpalash/VoiceStudio) — fully local ElevenLabs alternative: voice cloning, voice design, dubbing, transcription. CPU, NVIDIA or AMD ROCm. |
 | 🪟 | [**winbox**](charts/winbox) | `3.40` | **Deprecated.** [MikroTik Winbox](https://github.com/obeone/winbox-docker) in your browser — VNC-streamed, Wine-powered. Upstream is archived (no image rebuild since 2023); use MikroTik's native WinBox 4 instead. |
 
 > 💡 Each chart ships with a per-folder `README.md` and a `values.yaml` annotated for [helm-docs](https://github.com/norwoodj/helm-docs).
